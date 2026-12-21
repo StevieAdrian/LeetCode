@@ -13,6 +13,7 @@
 | [0049-group-anagrams](https://github.com/StevieAdrian/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/StevieAdrian/LeetCode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/StevieAdrian/LeetCode/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/StevieAdrian/LeetCode/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/StevieAdrian/LeetCode/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/StevieAdrian/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/StevieAdrian/LeetCode/tree/master/0217-contains-duplicate) |
@@ -408,6 +409,7 @@
 | ------- |
 | [0015-3sum](https://github.com/StevieAdrian/LeetCode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/StevieAdrian/LeetCode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/StevieAdrian/LeetCode/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/StevieAdrian/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/StevieAdrian/LeetCode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/StevieAdrian/LeetCode/tree/master/0347-top-k-frequent-elements) |
@@ -758,4 +760,8 @@
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/StevieAdrian/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/StevieAdrian/LeetCode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
