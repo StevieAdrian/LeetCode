@@ -116,6 +116,7 @@
 | [0217-contains-duplicate](https://github.com/StevieAdrian/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/StevieAdrian/LeetCode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/StevieAdrian/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [1079-letter-tile-possibilities](https://github.com/StevieAdrian/LeetCode/tree/master/1079-letter-tile-possibilities) |
 | [1096-brace-expansion-ii](https://github.com/StevieAdrian/LeetCode/tree/master/1096-brace-expansion-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/StevieAdrian/LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/StevieAdrian/LeetCode/tree/master/1331-rank-transform-of-an-array) |
@@ -242,6 +243,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/StevieAdrian/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/StevieAdrian/LeetCode/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/StevieAdrian/LeetCode/tree/master/1021-remove-outermost-parentheses) |
+| [1079-letter-tile-possibilities](https://github.com/StevieAdrian/LeetCode/tree/master/1079-letter-tile-possibilities) |
 | [1096-brace-expansion-ii](https://github.com/StevieAdrian/LeetCode/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/StevieAdrian/LeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1189-maximum-number-of-balloons](https://github.com/StevieAdrian/LeetCode/tree/master/1189-maximum-number-of-balloons) |
@@ -507,6 +509,7 @@
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/StevieAdrian/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0561-array-partition](https://github.com/StevieAdrian/LeetCode/tree/master/0561-array-partition) |
+| [1079-letter-tile-possibilities](https://github.com/StevieAdrian/LeetCode/tree/master/1079-letter-tile-possibilities) |
 | [1189-maximum-number-of-balloons](https://github.com/StevieAdrian/LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1833-maximum-ice-cream-bars](https://github.com/StevieAdrian/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/StevieAdrian/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -615,6 +618,7 @@
 | [0022-generate-parentheses](https://github.com/StevieAdrian/LeetCode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/StevieAdrian/LeetCode/tree/master/0039-combination-sum) |
 | [0301-remove-invalid-parentheses](https://github.com/StevieAdrian/LeetCode/tree/master/0301-remove-invalid-parentheses) |
+| [1079-letter-tile-possibilities](https://github.com/StevieAdrian/LeetCode/tree/master/1079-letter-tile-possibilities) |
 | [1096-brace-expansion-ii](https://github.com/StevieAdrian/LeetCode/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/StevieAdrian/LeetCode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Heap (Priority Queue)
